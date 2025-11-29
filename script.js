@@ -144,9 +144,16 @@ function exitFullscreenGame() {
     fullscreenGameContainer.classList.remove("fullscreen-game");
   }
 
-  // Ensure the in-page iframe remains visible (progress preserved)
-  if (iframe) {
-    iframe.style.display = "block";
+  // Ensure any in-page game iframes remain visible (progress preserved)
+  const gameIframes = document.querySelectorAll('.game-iframe');
+  if (gameIframes && gameIframes.length) {
+    gameIframes.forEach((frame) => {
+      try {
+        frame.style.display = 'block';
+      } catch (e) {
+        // ignore
+      }
+    });
   }
 
   // Enable scrolling
@@ -154,6 +161,37 @@ function exitFullscreenGame() {
 
   // Remove escape key listener
   document.removeEventListener("keydown", handleEscapeKey);
+}
+
+// Fullscreen for second (placeholder) game
+function enterFullscreenGame2() {
+  const fullscreenGame = document.getElementById("fullscreen-game");
+  const header = document.querySelector("header");
+  const footer = document.querySelector("footer");
+  const iframeWrapper = document.getElementById("inpage-iframe-wrapper-2");
+
+  if (header) header.style.display = "none";
+  if (footer) footer.style.display = "none";
+
+  if (fullscreenGame) {
+    fullscreenGame.classList.remove("hidden");
+    fullscreenGame.classList.add("fullscreen-game");
+  }
+
+  try {
+    if (iframeWrapper && iframeWrapper.requestFullscreen) {
+      iframeWrapper.requestFullscreen();
+    } else if (iframeWrapper && iframeWrapper.webkitRequestFullscreen) {
+      iframeWrapper.webkitRequestFullscreen();
+    } else if (iframeWrapper && iframeWrapper.msRequestFullscreen) {
+      iframeWrapper.msRequestFullscreen();
+    }
+  } catch (e) {
+    console.warn("Fullscreen request failed:", e);
+  }
+
+  document.body.style.overflow = "hidden";
+  document.addEventListener("keydown", handleEscapeKey);
 }
 
 function handleEscapeKey(event) {
