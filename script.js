@@ -72,45 +72,8 @@ function enterFullscreenGame() {
 
 // Enhanced fullscreen to load the exported RPG Maker MZ game in an iframe
 function enterFullscreenGame() {
-  const gameSection = document.querySelector("#game .game-placeholder");
-  const fullscreenGame = document.getElementById("fullscreen-game");
-  const header = document.querySelector("header");
-  const footer = document.querySelector("footer");
-  const mainContent = document.querySelector("main");
-  const iframe = document.getElementById("rpg-iframe");
-  const iframeWrapper =
-    document.getElementById("inpage-iframe-wrapper") ||
-    document.getElementById("game-iframe-wrapper");
-
-  // Hide header/footer but keep the main content area visible (so page doesn't blank out completely)
-  if (header) header.style.display = "none";
-  if (footer) footer.style.display = "none";
-
-  // Show fullscreen overlay container (used to style/cover page if needed)
-  const fullscreenGameContainer = document.getElementById("fullscreen-game");
-  if (fullscreenGameContainer) {
-    fullscreenGameContainer.classList.remove("hidden");
-    fullscreenGameContainer.classList.add("fullscreen-game");
-  }
-
-  // Request browser fullscreen on the in-page iframe wrapper so the iframe stays loaded
-  try {
-    if (iframeWrapper.requestFullscreen) {
-      iframeWrapper.requestFullscreen();
-    } else if (iframeWrapper.webkitRequestFullscreen) {
-      iframeWrapper.webkitRequestFullscreen();
-    } else if (iframeWrapper.msRequestFullscreen) {
-      iframeWrapper.msRequestFullscreen();
-    }
-  } catch (e) {
-    console.warn("Fullscreen request failed:", e);
-  }
-
-  // Prevent scrolling behind the fullscreen element
-  document.body.style.overflow = "hidden";
-
-  // Add escape key listener
-  document.addEventListener("keydown", handleEscapeKey);
+  // Use generic fullscreen helper for the first game iframe
+  enterFullscreenFor("rpg-iframe");
 }
 
 function exitFullscreenGame() {
@@ -144,16 +107,39 @@ function exitFullscreenGame() {
     fullscreenGameContainer.classList.remove("fullscreen-game");
   }
 
-  // Ensure any in-page game iframes remain visible (progress preserved)
-  const gameIframes = document.querySelectorAll('.game-iframe');
-  if (gameIframes && gameIframes.length) {
-    gameIframes.forEach((frame) => {
-      try {
-        frame.style.display = 'block';
-      } catch (e) {
-        // ignore
+  // If we moved an iframe into the fullscreen wrapper earlier, restore it to its original parent
+  try {
+    const prev = window._previousFullscreenState;
+    if (prev && prev.iframeId) {
+      const movedIframe = document.getElementById(prev.iframeId);
+      if (movedIframe && prev.originalParent) {
+        if (prev.originalNextSibling && prev.originalNextSibling.parentNode === prev.originalParent) {
+          prev.originalParent.insertBefore(movedIframe, prev.originalNextSibling);
+        } else {
+          prev.originalParent.appendChild(movedIframe);
+        }
+        // reset inline sizing (allow original wrapper to control size)
+        movedIframe.style.width = "100%";
+        movedIframe.style.height = "100%";
+        movedIframe.style.display = "block";
       }
-    });
+      // clear saved state
+      window._previousFullscreenState = null;
+    } else {
+      // Ensure any in-page game iframes remain visible (progress preserved)
+      const gameIframes = document.querySelectorAll('.game-iframe');
+      if (gameIframes && gameIframes.length) {
+        gameIframes.forEach((frame) => {
+          try {
+            frame.style.display = 'block';
+          } catch (e) {
+            // ignore
+          }
+        });
+      }
+    }
+  } catch (e) {
+    console.warn('Error restoring iframe after fullscreen exit', e);
   }
 
   // Enable scrolling
@@ -165,26 +151,54 @@ function exitFullscreenGame() {
 
 // Fullscreen for second (placeholder) game
 function enterFullscreenGame2() {
-  const fullscreenGame = document.getElementById("fullscreen-game");
+  // Use generic fullscreen helper for the second game iframe
+  enterFullscreenFor("rpg-iframe-2");
+}
+
+// Generic helper that moves the iframe into the fullscreen overlay, requests fullscreen,
+// and remembers original parent so we can move it back on exit.
+function enterFullscreenFor(iframeId) {
+  const iframe = document.getElementById(iframeId);
   const header = document.querySelector("header");
   const footer = document.querySelector("footer");
-  const iframeWrapper = document.getElementById("inpage-iframe-wrapper-2");
+  const fullscreenContainer = document.getElementById("fullscreen-game");
+  const targetWrapper = document.getElementById("game-iframe-wrapper");
 
+  if (!iframe || !targetWrapper || !fullscreenContainer) return;
+
+  // Hide header/footer
   if (header) header.style.display = "none";
   if (footer) footer.style.display = "none";
 
-  if (fullscreenGame) {
-    fullscreenGame.classList.remove("hidden");
-    fullscreenGame.classList.add("fullscreen-game");
+  // Show fullscreen overlay container
+  fullscreenContainer.classList.remove("hidden");
+  fullscreenContainer.classList.add("fullscreen-game");
+
+  // Save original location so we can restore later
+  window._previousFullscreenState = {
+    iframeId: iframeId,
+    originalParent: iframe.parentNode,
+    originalNextSibling: iframe.nextSibling,
+  };
+
+  // Move iframe into the fullscreen wrapper and ensure it fills the area
+  try {
+    targetWrapper.appendChild(iframe);
+    iframe.style.width = "100%";
+    iframe.style.height = "100%";
+    iframe.style.display = "block";
+  } catch (e) {
+    console.warn("Failed to move iframe into fullscreen wrapper:", e);
   }
 
+  // Request browser fullscreen on the fullscreen container (which now contains the iframe)
   try {
-    if (iframeWrapper && iframeWrapper.requestFullscreen) {
-      iframeWrapper.requestFullscreen();
-    } else if (iframeWrapper && iframeWrapper.webkitRequestFullscreen) {
-      iframeWrapper.webkitRequestFullscreen();
-    } else if (iframeWrapper && iframeWrapper.msRequestFullscreen) {
-      iframeWrapper.msRequestFullscreen();
+    if (targetWrapper.requestFullscreen) {
+      targetWrapper.requestFullscreen();
+    } else if (targetWrapper.webkitRequestFullscreen) {
+      targetWrapper.webkitRequestFullscreen();
+    } else if (targetWrapper.msRequestFullscreen) {
+      targetWrapper.msRequestFullscreen();
     }
   } catch (e) {
     console.warn("Fullscreen request failed:", e);
