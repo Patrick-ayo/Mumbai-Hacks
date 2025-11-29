@@ -603,6 +603,31 @@ header .text-xl {
   .login-button { display: inline-block; }
 }
 
+/* Enhance login button with sheen/glare like nav links */
+.login-button {
+  position: relative;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.login-button::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  height: 100%;
+  width: 60%;
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.65) 50%, rgba(255,255,255,0) 100%);
+  transform: skewX(-20deg);
+  transition: left 0.7s cubic-bezier(.2,.9,.3,1);
+  pointer-events: none;
+}
+.login-button:hover::after {
+  left: 140%;
+}
+.login-button:active { transform: translateY(-1px) scale(0.995) }
+.login-button:focus { outline: 3px solid rgba(255,255,255,0.12); outline-offset: 2px }
+
 /* Login form styles */
 .login-form { background: var(--bg-card); padding: 18px; border-radius: 6px; box-shadow: 0 6px 12px rgba(0,0,0,0.06) }
 .login-input { width:100%; padding:10px 12px; border:3px solid var(--brand-primary); border-radius:4px; background:var(--bg-secondary); font-family: "Press Start 2P", cursive; font-size:12px }
