@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Login - MISINFO" />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Login - MISINFO</title>
+  </head>
+  <body data-theme="light">
+    <!-- Background Video -->
+    <div class="video-background" aria-hidden="true">
+      <video
+        class="video-background-media"
+        src="animation.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+      ></video>
+      <div class="video-overlay"></div>
+    </div>
+
+    <header class="bg-[#057087] text-white p-4 pixel-border relative">
+      <div class="container mx-auto flex justify-between items-center">
+        <!-- Hoverable MISINFO logo -->
+        <div class="logo-container">
+          <div class="concept concept-two">
+            <div class="hover"><h1>M</h1></div>
+            <div class="hover"><h1>I</h1></div>
+            <div class="hover"><h1>S</h1></div>
+            <div class="hover"><h1>I</h1></div>
+            <div class="hover"><h1>N</h1></div>
+            <div class="hover"><h1>F</h1></div>
+            <div class="hover"><h1>O</h1></div>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation (kept minimal) -->
+        <nav class="desktop-nav hidden md:flex space-x-6 ml-auto">
+          <a href="index.html" class="nav-link"><span>HOME</span></a>
+          <a href="fact-check.html" class="nav-link"><span>FACT CHECK</span></a>
+          <a href="game.html" class="nav-link"><span>GAME</span></a>
+          <a href="resources.html" class="nav-link"><span>RESOURCES</span></a>
+        </nav>
+
+        <!-- Login button (desktop) -->
+        <div class="login-container hidden md:flex">
+          <button class="login-button pixel-border" aria-current="page">LOGIN</button>
+        </div>
+
+        <!-- Mobile Hamburger Menu -->
+        <button class="hamburger-menu pixel-border" onclick="toggleMobileNav()">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav class="mobile-nav nav-hidden pixel-border">
+        <a href="index.html" class="text-white hover:text-[#F38833] transition-colors">HOME</a>
+        <a href="fact-check.html" class="text-white hover:text-[#F38833] transition-colors">FACT CHECK</a>
+        <a href="game.html" class="text-white hover:text-[#F38833] transition-colors">GAME</a>
+        <a href="resources.html" class="text-white hover:text-[#F38833] transition-colors">RESOURCES</a>
+        <a href="login.html" class="text-white hover:text-[#F38833] transition-colors">LOGIN</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <section class="p-6 md:p-10 bg-[#F0EDE3] min-h-[60vh] flex items-center">
+        <div class="container mx-auto max-w-lg">
+          <h2 class="text-xl md:text-2xl font-bold text-center mb-6 text-[#057087]">LOGIN</h2>
+          <p class="text-center text-sm text-[#BC2231] mb-6">Sign in to access additional features (demo only).</p>
+
+          <form id="login-form" class="login-form p-6 bg-white pixel-border">
+            <label class="block mb-3">
+              <span class="text-xs font-bold text-[#057087]">Email</span>
+              <input class="login-input block mt-2" type="email" name="email" placeholder="you@example.com" required />
+            </label>
+
+            <label class="block mb-3">
+              <span class="text-xs font-bold text-[#057087]">Password</span>
+              <input class="login-input block mt-2" type="password" name="password" placeholder="••••••••" required />
+            </label>
+
+            <div class="flex items-center justify-between mt-4">
+              <button type="submit" class="login-submit">Sign in</button>
+              <a href="#" class="text-sm text-[#F38833] hover:underline">Forgot password?</a>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#057087] text-white p-6 pixel-border">
+      <div class="container mx-auto text-center">
+        <p class="text-sm">© 2025 MISINFO - Fighting Fake News Daily</p>
+      </div>
+    </footer>
+
+    <script>
+      // Basic UI behavior: prevent real submission (demo)
+      document.getElementById('login-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const form = e.target;
+        const email = form.email.value;
+        alert('Demo login submitted for: ' + email + '\n\nThis is a placeholder page — no auth is performed.');
+      });
+
+      // Simple mobile nav toggle (reused from site)
+      function toggleMobileNav(){
+        const nav = document.querySelector('.mobile-nav');
+        nav.classList.toggle('nav-visible');
+      }
+    </script>
+  </body>
+</html>
