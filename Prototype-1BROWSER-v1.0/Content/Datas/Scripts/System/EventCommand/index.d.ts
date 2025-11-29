@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 export * from "./AllowForbidMainMenu.js";
 export * from "./AllowForbidSaves.js";
 export * from "./Base.js";

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Hero } from "./Hero.js";
 import { ProgressionTable } from "./ProgressionTable.js";
 import { Loot } from "./Loot.js";

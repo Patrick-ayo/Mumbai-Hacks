@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Translatable } from "./Translatable.js";
 import { Enum } from "../Common/index.js";
 import TitleCommandKind = Enum.TitleCommandKind;

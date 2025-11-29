@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { AnimationFrameElement } from "./AnimationFrameElement.js";
 import { AnimationFrameEffect } from "./AnimationFrameEffect.js";

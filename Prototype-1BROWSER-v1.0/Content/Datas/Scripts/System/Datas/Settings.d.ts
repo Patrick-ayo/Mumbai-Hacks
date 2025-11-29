@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /** @class
  *  All the settings datas.
  *  @static

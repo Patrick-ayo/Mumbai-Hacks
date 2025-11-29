@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /** @class
  *  The abstract class who model the Structure of RPM datas.
  *  @static

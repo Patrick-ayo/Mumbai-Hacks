@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { Vector3 } from "../Core/index.js";
 /** @class

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { SpecialElement } from "./SpecialElement.js";
 import { Enum } from "../Common/index.js";
 import ShapeKind = Enum.ShapeKind;

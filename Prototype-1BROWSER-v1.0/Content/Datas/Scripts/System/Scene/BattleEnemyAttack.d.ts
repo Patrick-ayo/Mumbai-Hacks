@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Scene, System } from "../index.js";
 import { Enum } from "../Common/index.js";
 declare class BattleEnemyAttack {

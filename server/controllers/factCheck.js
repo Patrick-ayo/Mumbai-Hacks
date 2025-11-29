@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 const factCheckService = require("../services/factCheck.js");
 
 exports.checkClaim = async (req, res, next) => {

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { MapObject } from "../Core/index.js";
 import { EventCommand, System } from "../index.js";
 /** @class

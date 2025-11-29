@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { MapObject, Position } from "../Core/index.js";
 /** @class

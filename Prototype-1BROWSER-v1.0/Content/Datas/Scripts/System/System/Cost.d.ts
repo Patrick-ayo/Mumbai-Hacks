@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import DamagesKind = Enum.DamagesKind;
 import { Base } from "./Base.js";

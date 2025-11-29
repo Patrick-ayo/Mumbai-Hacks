@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /** @class
  *  Datas structure of tree.
  *  @param {Node} parent - Parent of the node

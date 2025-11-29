@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { WindowChoices, WindowBox } from "../Core/index.js";
 import { MenuBase } from "./MenuBase.js";
 interface StructPositionChoice {

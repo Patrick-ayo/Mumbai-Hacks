@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { Picture2D, WindowChoices } from "../Core/index.js";
 /**

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import ElementMapKind = Enum.ElementMapKind;
 import { Position } from "./Position.js";

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /**
  * The key event class used to convert Qt keys to web keys.
  *

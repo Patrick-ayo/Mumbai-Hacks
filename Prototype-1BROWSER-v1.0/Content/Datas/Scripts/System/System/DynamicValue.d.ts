@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import DynamicValueKind = Enum.DynamicValueKind;
 import { System } from "../index.js";

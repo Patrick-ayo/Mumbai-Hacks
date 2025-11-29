@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import PictureKind = Enum.PictureKind;
 import { Picture2D, CollisionSquare } from "../Core/index.js";

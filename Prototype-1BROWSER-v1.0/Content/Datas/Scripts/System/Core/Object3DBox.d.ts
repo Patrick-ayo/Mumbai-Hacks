@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { StructMapElementCollision } from "./MapElement.js";
 import { System, Core } from "../index.js";
 import { Position } from "./Position.js";

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import { Icon } from "./Icon.js";
 import { Translatable } from "./Translatable.js";

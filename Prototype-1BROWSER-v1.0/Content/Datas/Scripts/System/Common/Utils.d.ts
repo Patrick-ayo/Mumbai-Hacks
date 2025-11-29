@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 interface systemJsonList {
     list: Record<string, any>[];
     listIDs?: any[];

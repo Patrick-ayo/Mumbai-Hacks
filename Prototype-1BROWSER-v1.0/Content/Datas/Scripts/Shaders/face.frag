@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 uniform sampler2D t;
 uniform vec4 colorD;
 uniform bool reverseH;

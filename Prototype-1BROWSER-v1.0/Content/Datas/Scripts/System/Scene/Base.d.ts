@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Camera, ReactionInterpreter, MapObject } from "../Core/index.js";
 import { System, Graphic } from "../index.js";
 /**

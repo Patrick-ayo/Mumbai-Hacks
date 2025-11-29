@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 /** @class
  *  An event command for a comment (ignored).

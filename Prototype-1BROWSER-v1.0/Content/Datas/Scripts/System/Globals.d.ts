@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { THREE_TYPE } from "./Definitions.js";
 /**
  * @module Three.js

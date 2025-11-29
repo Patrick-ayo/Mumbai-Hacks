@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import AnimationEffectConditionKind = Enum.AnimationEffectConditionKind;
 import { Base } from "./Base.js";

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /** @class
  *  All the variables datas.
  *  @static

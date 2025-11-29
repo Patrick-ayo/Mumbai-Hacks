@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 // A simple global error handler
 exports.errorHandler = (err, req, res, next) => {
   console.error(err); // Log the full error to the console

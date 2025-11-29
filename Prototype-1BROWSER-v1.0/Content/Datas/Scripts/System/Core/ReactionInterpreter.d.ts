@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { MapObject, Node } from "./index.js";
 import { System } from "../index.js";
 /** @class

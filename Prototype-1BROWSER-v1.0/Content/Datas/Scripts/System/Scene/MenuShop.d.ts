@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Item, Player, WindowBox, WindowChoices } from "../Core/index.js";
 import { SpinBox } from "../Core/SpinBox.js";
 import { StructPositionChoice } from "./Menu.js";

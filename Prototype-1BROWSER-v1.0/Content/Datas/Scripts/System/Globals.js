@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /*
   The module who hold libraries who can't be loaded normally using the ES6 module fashion.
   Such as Three.js

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Scene, Graphic } from "../index.js";
 /** @class
 *   A scene for the loading.

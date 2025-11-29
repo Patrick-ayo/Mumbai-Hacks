@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Translatable } from "./Translatable.js";
 /** @class
  *  A statistic of the game.

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import { System } from "../index.js";
 import PictureKind = Enum.PictureKind;

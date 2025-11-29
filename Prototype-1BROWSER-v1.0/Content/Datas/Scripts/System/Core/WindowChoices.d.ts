@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Bitmap } from "./Bitmap.js";
 import { Enum } from "../Common/index.js";
 import OrientationWindow = Enum.OrientationWindow;

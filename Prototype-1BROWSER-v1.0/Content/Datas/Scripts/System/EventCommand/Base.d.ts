@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { MapObject } from "../Core/index.js";
 interface StructIterator {
     i: number;

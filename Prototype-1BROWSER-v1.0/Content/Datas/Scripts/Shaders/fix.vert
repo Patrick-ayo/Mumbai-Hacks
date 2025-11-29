@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 #define LAMBERT
 varying vec3 vLightFront;
 varying vec3 vIndirectFront;

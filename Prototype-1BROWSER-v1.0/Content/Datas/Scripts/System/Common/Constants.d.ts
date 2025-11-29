@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /**
  *
  * The common class for constants.

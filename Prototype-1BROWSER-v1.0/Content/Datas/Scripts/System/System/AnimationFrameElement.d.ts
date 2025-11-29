@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { Picture2D, Vector2 } from "../Core/index.js";
 /** @class

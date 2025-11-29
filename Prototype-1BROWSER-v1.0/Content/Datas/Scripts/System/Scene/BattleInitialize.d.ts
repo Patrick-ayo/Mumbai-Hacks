@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Scene } from "../index.js";
 declare class BattleInitialize {
     battle: Scene.Battle;

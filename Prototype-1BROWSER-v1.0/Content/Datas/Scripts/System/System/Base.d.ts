@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /**
  *  The superclass that define all the System classes structure.
  *  @abstract

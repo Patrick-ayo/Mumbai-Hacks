@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Scene } from "../index.js";
 import { Picture2D } from "../Core/index.js";
 /** @class

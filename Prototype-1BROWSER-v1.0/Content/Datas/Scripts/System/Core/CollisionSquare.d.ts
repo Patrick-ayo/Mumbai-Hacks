@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /** @class
  *  A collision settings in a texture square.
 */

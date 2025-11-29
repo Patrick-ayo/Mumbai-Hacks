@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Vector2, Vector3 } from "../Core/index.js";
 /**
  * The static class for Math related function.

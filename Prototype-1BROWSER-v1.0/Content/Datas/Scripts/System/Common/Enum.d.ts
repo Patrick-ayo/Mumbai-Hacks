@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 declare namespace Enum {
     /**
      *   Enum for the different command moves kind.

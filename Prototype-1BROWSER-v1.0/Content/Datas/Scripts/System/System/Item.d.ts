@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { CommonSkillItem } from "./CommonSkillItem.js";
 import { Enum } from "../Common/index.js";
 import { Battler } from "../Core/index.js";

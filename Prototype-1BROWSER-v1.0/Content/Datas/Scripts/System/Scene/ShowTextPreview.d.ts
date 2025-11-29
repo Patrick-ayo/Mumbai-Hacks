@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { EventCommand } from "../index.js";
 import { Base } from "./Base.js";
 /**

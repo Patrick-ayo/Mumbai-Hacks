@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { System } from "../index.js";
 /** @class
  *  The class who handles plugins of RPG Paper Maker.

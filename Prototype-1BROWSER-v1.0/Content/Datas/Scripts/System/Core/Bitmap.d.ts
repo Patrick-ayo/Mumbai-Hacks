@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /** @class
  *  A bitmap is something that can be drawn on the HUD. It can be a window,
  *  a text, an image...

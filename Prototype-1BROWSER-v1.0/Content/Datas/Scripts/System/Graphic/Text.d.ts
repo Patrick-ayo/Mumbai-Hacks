@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import Align = Enum.Align;
 import AlignVertical = Enum.AlignVertical;

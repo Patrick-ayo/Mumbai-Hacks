@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Graphic, System } from "../index.js";
 interface ExtrasKind {
     loadAGame: System.Translatable;

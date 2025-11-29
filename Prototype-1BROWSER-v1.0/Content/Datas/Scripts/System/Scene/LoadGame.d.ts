@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { SaveLoadGame } from "./SaveLoadGame.js";
 import { Picture2D } from "../Core/index.js";
 /** @class

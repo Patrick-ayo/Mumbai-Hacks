@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Translatable } from "./Translatable.js";
 import { System } from "../index.js";
 import { Skill } from "../Core/index.js";

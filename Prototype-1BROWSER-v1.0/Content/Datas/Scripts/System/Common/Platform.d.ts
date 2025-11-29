@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /**
  * A class replaced according to te platform used (desktop, browser, mobile...)
  *

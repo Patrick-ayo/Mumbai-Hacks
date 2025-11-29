@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Bitmap } from "../Core/index.js";
 /**
  *  @class

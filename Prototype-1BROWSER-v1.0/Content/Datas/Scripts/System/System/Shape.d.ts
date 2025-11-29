@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import CustomShapeKind = Enum.CustomShapeKind;
 import { Base } from "./Base.js";

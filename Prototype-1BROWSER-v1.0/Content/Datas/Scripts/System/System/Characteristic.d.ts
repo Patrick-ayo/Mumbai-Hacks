@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Enum } from "../Common/index.js";
 import { Base } from "./Base.js";
 import { DynamicValue } from "./DynamicValue.js";

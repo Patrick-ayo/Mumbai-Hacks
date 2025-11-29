@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 declare class ArrayUtils {
     constructor();
     static removeAt(array: any[], index: number): void;

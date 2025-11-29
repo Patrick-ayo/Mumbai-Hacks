@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /**
  * The data class who manage Sprite anchor in 2D
  */

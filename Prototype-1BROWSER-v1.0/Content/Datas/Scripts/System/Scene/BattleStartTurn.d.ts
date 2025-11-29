@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Scene } from "../index.js";
 import { Enum } from "../Common/index.js";
 import { Battler, ReactionInterpreter } from "../Core/index.js";

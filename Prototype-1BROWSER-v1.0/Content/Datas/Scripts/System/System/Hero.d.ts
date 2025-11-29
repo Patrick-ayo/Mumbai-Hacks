@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Class } from "./Class.js";
 import { System } from "../index.js";
 import { StatisticProgression } from "./StatisticProgression.js";

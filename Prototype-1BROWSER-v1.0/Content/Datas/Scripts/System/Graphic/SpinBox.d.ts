@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Graphic } from "../index.js";
 import { Base } from "./Base.js";
 /** @class

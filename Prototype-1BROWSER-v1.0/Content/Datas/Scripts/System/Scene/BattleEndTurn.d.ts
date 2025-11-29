@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Scene } from "../index.js";
 import { ReactionInterpreter } from "../Core/index.js";
 declare class BattleEndTurn {

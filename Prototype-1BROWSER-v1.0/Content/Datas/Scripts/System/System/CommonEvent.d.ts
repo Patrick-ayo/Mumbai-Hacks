@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { Parameter } from "./Parameter.js";
 /** @class

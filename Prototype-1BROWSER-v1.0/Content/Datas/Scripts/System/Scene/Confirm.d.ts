@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { WindowBox, WindowChoices } from "../Core/index.js";
 import { Base } from "./Base.js";
 /**

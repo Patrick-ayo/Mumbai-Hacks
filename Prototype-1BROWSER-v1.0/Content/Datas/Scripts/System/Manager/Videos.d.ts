@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /** @class
  *  The manager for songs.
  *  @static

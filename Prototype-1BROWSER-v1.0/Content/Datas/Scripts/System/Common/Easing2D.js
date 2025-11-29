@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /**
  * The static class who handle easing in 2D
  */

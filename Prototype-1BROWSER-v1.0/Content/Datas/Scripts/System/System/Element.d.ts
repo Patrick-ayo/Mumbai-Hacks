@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Icon } from "./Icon.js";
 import { DynamicValue } from "./DynamicValue.js";
 /** @class

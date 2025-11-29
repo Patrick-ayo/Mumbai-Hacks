@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Node } from "./Node.js";
 /** @class
  *  Datas structure of tree.

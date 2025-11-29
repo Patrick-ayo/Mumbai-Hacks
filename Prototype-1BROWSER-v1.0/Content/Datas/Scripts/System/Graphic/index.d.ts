@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 export * from "./Equip.js";
 export * from "./EquipStats.js";
 export * from "./Base.js";

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { WindowBox, WindowChoices } from "../Core/index.js";
 import { StructPositionChoice } from "./Menu.js";

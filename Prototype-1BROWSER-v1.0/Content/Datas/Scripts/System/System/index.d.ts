@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 export * from "./Animation.js";
 export * from "./AnimationFrame.js";
 export * from "./AnimationFrameEffect.js";

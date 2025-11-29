@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Graphic } from "../index.js";
 /** @class
  *  A chrono in the game.

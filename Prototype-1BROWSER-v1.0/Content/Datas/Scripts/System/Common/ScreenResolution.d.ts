@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /**
  * A static class for having a quick access to screen resolution variables and functions;
  *

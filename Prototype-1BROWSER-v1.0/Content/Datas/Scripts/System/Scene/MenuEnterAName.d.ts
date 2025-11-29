@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Frame, Picture2D, Player, WindowBox, WindowChoices } from "../Core/index.js";
 import { MenuBase } from "./MenuBase.js";
 /**

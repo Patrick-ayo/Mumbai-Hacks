@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /**
  * The static class containing all the files paths.
  *

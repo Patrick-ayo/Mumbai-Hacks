@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { DynamicValue } from "./DynamicValue.js";
 import { Monster } from "./Monster.js";

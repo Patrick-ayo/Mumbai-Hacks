@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /*
     RPG Paper Maker Copyright (C) 2017-2023 Wano
     RPG Paper Maker engine is under proprietary license.

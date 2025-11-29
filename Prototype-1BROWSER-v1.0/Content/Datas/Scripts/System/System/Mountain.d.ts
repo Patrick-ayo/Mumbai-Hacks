@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { SpecialElement } from "./SpecialElement.js";
 /** @class
  *  A mountain of the game.

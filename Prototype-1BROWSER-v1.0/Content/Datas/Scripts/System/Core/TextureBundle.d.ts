@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /** @class
  *  Several textures in a single file.
  */

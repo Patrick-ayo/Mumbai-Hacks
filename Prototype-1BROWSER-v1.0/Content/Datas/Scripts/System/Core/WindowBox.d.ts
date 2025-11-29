@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Bitmap } from "./Bitmap.js";
 import { Graphic } from "../index.js";
 /**

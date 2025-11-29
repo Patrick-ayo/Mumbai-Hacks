@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Vector3 } from "./index.js";
 /** @class
  *  The data class for portion.

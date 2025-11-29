@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Bitmap, Picture2D, Tree, Node } from "../Core/index.js";
 import { Graphic } from "../index.js";
 import { Enum } from "../Common/index.js";

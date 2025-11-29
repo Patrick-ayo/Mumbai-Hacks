@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 // animations-demo.js
 // Small demo script showing a simple hexagon canvas draw (not production, just explanatory)
 

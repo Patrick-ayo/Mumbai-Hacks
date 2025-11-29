@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Game } from "../Core/index.js";
 import { Graphic } from "../index.js";
 import { Base } from "./Base.js";

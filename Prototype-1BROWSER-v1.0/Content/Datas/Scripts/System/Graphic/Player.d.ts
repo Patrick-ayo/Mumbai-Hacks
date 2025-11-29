@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Graphic, Core, System } from "../index.js";
 import { Picture2D, Frame, Rectangle } from "../Core/index.js";
 import { Base } from "./Base.js";

@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { WindowBox, WindowChoices, Game } from "../Core/index.js";
 import { Graphic } from "../index.js";

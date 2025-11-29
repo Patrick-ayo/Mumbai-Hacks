@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Base } from "./Base.js";
 import { Enum } from "../Common/index.js";
 import ObjectMovingKind = Enum.ObjectMovingKind;

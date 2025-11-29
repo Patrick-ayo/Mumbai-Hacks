@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 import { Bitmap } from "./Bitmap.js";
 import { WindowBox } from "./WindowBox.js";
 /**
