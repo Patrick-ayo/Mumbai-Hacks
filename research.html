@@ -14,6 +14,10 @@
     <header class="bg-[#057087] text-white p-4 pixel-border relative">
         <div class="container mx-auto flex justify-between items-center">
             <div class="text-lg md:text-xl">MISINFO AWARENESS</div>
+            <!-- Login button (desktop) -->
+            <div class="login-container hidden md:flex">
+                <button class="login-button pixel-border" onclick="window.location.href='login.html'">LOGIN</button>
+            </div>
             
             <!-- Desktop Navigation -->
             <nav class="desktop-nav hidden md:flex space-x-6">
@@ -38,6 +42,7 @@
             <a href="index.html#fact-check" class="text-white hover:text-[#F38833] transition-colors">FACT CHECK</a>
             <a href="index.html#game" class="text-white hover:text-[#F38833] transition-colors">GAME</a>
             <a href="index.html#resources" class="text-white hover:text-[#F38833] transition-colors">RESOURCES</a>
+            <a href="login.html" class="text-white hover:text-[#F38833] transition-colors">LOGIN</a>
             <button class="theme-toggle w-full text-left mt-4" onclick="toggleTheme()">
                 <i class="fas fa-moon" id="theme-icon-mobile"></i> change theme
             </button>
