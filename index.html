@@ -51,13 +51,8 @@
           </div>
         </div>
 
-        <!-- Login button (desktop) -->
-        <div class="login-container hidden md:flex">
-          <button class="login-button pixel-border" onclick="window.location.href='login.html'">LOGIN</button>
-        </div>
-
   <!-- Desktop Navigation (sparkle effect) -->
-  <nav class="desktop-nav hidden md:flex space-x-6 ml-auto">
+  <nav class="desktop-nav hidden md:flex space-x-6">
           <a href="index.html" class="nav-link">
             <svg
               viewBox="0 0 96 96"
@@ -157,6 +152,11 @@
 
           <!-- login removed -->
         </nav>
+
+        <!-- Login button (desktop, right aligned) -->
+        <div class="login-container hidden md:flex ml-auto">
+          <button class="login-button pixel-border" onclick="window.location.href='login.html'">LOGIN</button>
+        </div>
 
         <!-- Mobile Hamburger Menu -->
         <button class="hamburger-menu pixel-border" onclick="toggleMobileNav()">
