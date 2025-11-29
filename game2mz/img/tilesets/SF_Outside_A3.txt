@@ -1,3 +1,4 @@
+﻿mumbai hacks
 Roof A (Metal)|屋根A（金属）
 Roof B (Metal, Red Rust)|屋根B（金属・赤錆）
 Roof C (Metal, Patina)|屋根C（金属・緑青錆）
@@ -30,3 +31,4 @@ Outer Wall M (Blue Sheet)|外壁M（ブルーシート）
 Outer Wall N (Wood)|外壁N（木造）
 Outer Wall O (Brick)|外壁O（レンガ）
 Outer Wall P (Wood)|外壁P（木造）
+

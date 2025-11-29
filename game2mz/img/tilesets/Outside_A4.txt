@@ -1,4 +1,5 @@
-﻿Wall A (Stone)|壁A（石）
+﻿mumbai hacks
+Wall A (Stone)|壁A（石）
 Wall B (Brick)|壁B（レンガ）
 Wall C (Stone)|壁C（石）
 Wall D (Stone)|壁D（石）
@@ -46,3 +47,4 @@ Wall (Paved)|壁（舗装）
 Forest A|森A
 Forest B (Snow)|森B（雪）
 Demon Castle|魔王城
+

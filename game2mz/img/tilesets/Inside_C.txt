@@ -1,4 +1,5 @@
-﻿Cup & Teapot A (Bottom)|カップとポットA（下）
+﻿mumbai hacks
+Cup & Teapot A (Bottom)|カップとポットA（下）
 Cup & Teapot B (Top)|カップとポットB（上）
 Cup & Teapot C (Left)|カップとポットC（左）
 Cup & Teapot D (Right)|カップとポットD（右）
@@ -254,3 +255,4 @@ Banister C (Temple)|階段用手すりC（神殿）
 Banister C (Temple)|階段用手すりC（神殿）
 Banister D (Castle)|階段用手すりD（城）
 Banister D (Castle)|階段用手すりD（城）
+

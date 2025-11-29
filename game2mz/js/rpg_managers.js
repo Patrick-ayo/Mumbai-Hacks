@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 //=============================================================================
 // rpg_managers.js v1.6.1
 //=============================================================================
@@ -2837,3 +2838,4 @@ PluginManager.loadScript = function(name) {
 PluginManager.onError = function(e) {
     this._errorUrls.push(e.target._url);
 };
+

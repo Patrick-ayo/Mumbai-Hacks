@@ -1,4 +1,5 @@
-﻿Transparent|透明
+﻿mumbai hacks
+Transparent|透明
 Neon Shop Sign (Weapon)|ネオン看板（武器屋）
 Neon Shop Sign (Armor)|ネオン看板（防具屋）
 Neon Shop Sign (Item)|ネオン看板（アイテム屋）
@@ -254,3 +255,4 @@ Hole A (Metal Ladder)|穴A（鉄ばしご）
 Hole B (Metal Stairs)|穴B（金属階段）
 Hole C (Rope)|穴C（ロープ）
 Hole|穴
+

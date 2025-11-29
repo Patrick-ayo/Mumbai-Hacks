@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 var PIXI;
 (function (PIXI) {
     var tilemap;

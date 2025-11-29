@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /*:
  * @plugindesc Plugin used to set basic parameters.
  * @author RM CoreScript team

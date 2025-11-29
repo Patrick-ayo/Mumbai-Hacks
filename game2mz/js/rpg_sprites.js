@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 //=============================================================================
 // rpg_sprites.js v1.6.1
 //=============================================================================
@@ -2689,3 +2690,4 @@ Spriteset_Battle.prototype.isAnyoneMoving = function() {
 Spriteset_Battle.prototype.isBusy = function() {
     return this.isAnimationPlaying() || this.isAnyoneMoving();
 };
+

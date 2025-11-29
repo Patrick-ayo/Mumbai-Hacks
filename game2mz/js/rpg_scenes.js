@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 //=============================================================================
 // rpg_scenes.js v1.6.1
 //=============================================================================
@@ -2687,3 +2688,4 @@ Scene_Gameover.prototype.isTriggered = function() {
 Scene_Gameover.prototype.gotoTitle = function() {
     SceneManager.goto(Scene_Title);
 };
+

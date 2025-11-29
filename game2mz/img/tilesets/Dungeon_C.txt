@@ -1,4 +1,5 @@
-﻿Decorative Pillar A (Stone)|装飾柱A（石）
+﻿mumbai hacks
+Decorative Pillar A (Stone)|装飾柱A（石）
 Decorative Pillar B (Stone)|装飾柱B（石）
 Decorative Pillar C (Temple)|装飾柱C（遺跡）
 Decorative Pillar D (Rock Cave)|装飾柱D（岩洞窟）
@@ -254,3 +255,4 @@ Throne A|玉座A
 Throne B (Demon Castle)|玉座B（魔王城）
 Throne B (Demon Castle)|玉座B（魔王城）
 Throne B (Demon Castle)|玉座B（魔王城）
+

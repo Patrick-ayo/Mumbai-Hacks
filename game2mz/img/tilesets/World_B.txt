@@ -1,4 +1,5 @@
-﻿Transparent|透明
+﻿mumbai hacks
+Transparent|透明
 Sign|立て札
 Pier (H)|桟橋（横）
 Pier (V)|桟橋（縦）
@@ -254,3 +255,4 @@ Cloud Land (Temple)|雲の大地（神殿）
 Cloud Land (Temple)|雲の大地（神殿）
 Cloud Land (Castle)|雲の大地（城）
 Cloud Land (Castle)|雲の大地（城）
+

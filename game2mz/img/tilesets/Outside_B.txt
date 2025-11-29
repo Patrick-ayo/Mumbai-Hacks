@@ -1,4 +1,5 @@
-﻿Transparent|透明
+﻿mumbai hacks
+Transparent|透明
 Shop Sign (Sword)|看板（剣）
 Shop Sign (Sword & Shield)|看板（剣と盾）
 Shop Sign (Armor)|看板（鎧）
@@ -254,3 +255,4 @@ Hole A (Metal Ladder)|穴A（鉄ばしご）
 Hole B (Rope Ladder)|穴B（縄ばしご）
 Hole C (Rope)|穴C（ロープ）
 Hole D|穴D
+

@@ -1,4 +1,5 @@
-﻿Transparent|透明
+﻿mumbai hacks
+Transparent|透明
 Beanstalk A|豆の木A
 Stairs A (Up)|階段A（上り）
 Stairs B (Up)|階段B（上り）
@@ -254,3 +255,4 @@ Jail Bars|鉄格子
 Jail Bars|鉄格子
 Jail Bars|鉄格子
 Jail Bars|鉄格子
+

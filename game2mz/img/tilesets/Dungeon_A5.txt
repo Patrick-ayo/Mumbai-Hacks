@@ -1,4 +1,5 @@
-﻿Darkness|暗闇
+﻿mumbai hacks
+Darkness|暗闇
 Translucent Floor A|半透明の床A
 Translucent Floor B|半透明の床B
 Translucent Floor C|半透明の床C
@@ -126,3 +127,4 @@ Directional Floor Tile C (Left)|方向床C（左）
 Directional Floor Tile D (Right)|方向床D（右）
 Relief Floor Tile C (Gold)|レリーフ床C（金）
 Relief Floor Tile D (Gold, Ruins)|レリーフ床D（金・廃墟）
+

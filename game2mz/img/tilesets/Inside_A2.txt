@@ -1,4 +1,5 @@
-﻿Wood Floor A|木の床A
+﻿mumbai hacks
+Wood Floor A|木の床A
 Cobblestones A|石畳A
 Rug A|じゅうたんA
 Straw Mat|ござ
@@ -30,3 +31,4 @@ Hole D|穴D
 Raised Stone D|石段D
 Wire mesh|金網
 Table D|テーブルD
+

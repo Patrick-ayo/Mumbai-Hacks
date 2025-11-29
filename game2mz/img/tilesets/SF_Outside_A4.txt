@@ -1,3 +1,4 @@
+﻿mumbai hacks
 Wall A (Concrete)|壁A（コンクリート）
 Wall B (Concrete, Dirty)|壁B（コンクリート・汚れ）
 Wall C (Block)|壁C（ブロック）
@@ -46,3 +47,4 @@ Wall T (Wood)|壁T（木造）
 Wall U (Wood, Dirty)|壁U（木造・汚れ）
 Wall V (Building)|壁V（ビル）
 Wall W (Building)|壁W（ビル）
+

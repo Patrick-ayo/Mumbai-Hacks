@@ -1,4 +1,5 @@
-﻿Transparent|透明
+﻿mumbai hacks
+Transparent|透明
 Stairs A (Up)|階段A（上り）
 Stairs B (Up)|階段B（上り）
 Stairs C (Up)|階段C（上り）
@@ -254,3 +255,4 @@ Large Desk B|大きいデスクB
 Roulette Table|ルーレット台
 Roulette Table|ルーレット台
 Roulette Table|ルーレット台
+

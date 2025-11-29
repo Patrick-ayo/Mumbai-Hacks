@@ -1,3 +1,4 @@
+﻿/* mumbai hacks */
 /*!
  * pixi.js - v4.5.4
  * Compiled Wed, 23 Aug 2017 10:08:43 UTC
@@ -40316,3 +40317,4 @@ global.PIXI = exports; // eslint-disable-line
 
 
 //# sourceMappingURL=pixi.js.map
+
