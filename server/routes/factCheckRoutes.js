@@ -1,4 +1,4 @@
-﻿/* mumbai hacks */
+/* mumbai hacks */
 const express = require("express");
 const multer = require("multer");
 const dotenv = require("dotenv");
@@ -11,8 +11,8 @@ const router = express.Router();
 const upload = multer({ dest: "uploads/" });
 
 const client = new OpenAI({
-  baseURL: "https://api.a4f.co/v1",
-  apiKey: process.env.OPENAI_API_KEY,
+  baseURL: "https://generativelanguage.googleapis.com/v1beta/openai/",
+  apiKey: process.env.GEMINI_API_KEY,
 });
 
 // --- Text Fact Checking ---
@@ -21,7 +21,7 @@ router.post("/fact-check", async (req, res) => {
     const { claim } = req.body;
 
     const response = await client.chat.completions.create({
-      model: "provider-3/gpt-4o-mini",
+      model: "gemini-2.5-flash",
       messages: [
         {
           role: "system",
@@ -48,7 +48,7 @@ router.post("/fact-check-image", upload.single("image"), async (req, res) => {
     const filePath = req.file.path;
 
     const response = await client.chat.completions.create({
-      model: "gpt-4.1-mini", // supports vision
+      model: "gemini-2.5-flash", // supports vision
       messages: [
         {
           role: "system",

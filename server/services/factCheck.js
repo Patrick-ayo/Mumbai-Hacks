@@ -2,6 +2,79 @@
 const apiClient = require("../utils/api.js");
 const config = require("../config");
 
+const STOP_WORDS = new Set([
+  "a",
+  "an",
+  "the",
+  "and",
+  "or",
+  "to",
+  "of",
+  "for",
+  "in",
+  "on",
+  "with",
+  "at",
+  "by",
+  "is",
+  "are",
+  "was",
+  "were",
+  "be",
+  "this",
+  "that",
+  "there",
+  "it",
+  "as",
+  "from",
+]);
+
+const normalize = (text = "") => text.toLowerCase().replace(/[^a-z0-9\s]/g, " ");
+
+const extractKeywords = (text) =>
+  normalize(text)
+    .split(/\s+/)
+    .filter((word) => word.length > 2 && !STOP_WORDS.has(word));
+
+const synthesizeWithoutAi = (claim, searchResults) => {
+  const claimKeywords = new Set(extractKeywords(claim));
+
+  const scored = searchResults
+    .map((item) => {
+      const combined = `${item.title || ""} ${item.snippet || ""}`;
+      const words = extractKeywords(combined);
+      const overlap = words.filter((word) => claimKeywords.has(word));
+      return {
+        ...item,
+        overlapScore: overlap.length,
+      };
+    })
+    .sort((a, b) => b.overlapScore - a.overlapScore);
+
+  const top = scored.slice(0, 3);
+  const sources = scored
+    .map((item) => item.link)
+    .filter((link) => typeof link === "string" && link.length > 0)
+    .slice(0, 8);
+
+  const conclusion =
+    scored.filter((item) => item.overlapScore >= 3).length >= 2
+      ? "Supported"
+      : "Insufficient Information";
+
+  const summary = top.length
+    ? `Live search results were used to summarize the claim because the AI model is currently unavailable or rate-limited. The closest matching reports suggest: ${top
+        .map((item) => item.title || "untitled source")
+        .join("; ")}.`
+    : "Live search results were found, but there was not enough clear overlap to produce a confident summary.";
+
+  return {
+    conclusion,
+    summary,
+    sources,
+  };
+};
+
 exports.verifyClaim = async (claim) => {
   console.log(`[SERVICE] 1. Received claim: "${claim}"`);
 
@@ -64,10 +137,17 @@ exports.verifyClaim = async (claim) => {
     `;
 
     console.log("[SERVICE] 5. Calling apiClient.fetchAiResponse...");
-    const aiResponse = await apiClient.fetchAiResponse(prompt);
-    console.log("[SERVICE] 6. COMPLETED apiClient.fetchAiResponse.");
-
-    return aiResponse;
+    try {
+      const aiResponse = await apiClient.fetchAiResponse(prompt);
+      console.log("[SERVICE] 6. COMPLETED apiClient.fetchAiResponse.");
+      return aiResponse;
+    } catch (aiError) {
+      console.error(
+        "[SERVICE] AI unavailable, using search fallback:",
+        aiError.message
+      );
+      return synthesizeWithoutAi(claim, searchResults);
+    }
   } catch (error) {
     console.error("!!! [SERVICE] CRITICAL ERROR:", error.message);
     throw error;

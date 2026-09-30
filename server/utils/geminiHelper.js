@@ -1,4 +1,4 @@
-﻿/* mumbai hacks */
+/* mumbai hacks */
 const axios = require("axios");
 
 /**
@@ -12,7 +12,7 @@ async function callGeminiWithRetry(payload, retries = 3, delay = 2000) {
   for (let i = 0; i < retries; i++) {
     try {
       const response = await axios.post(
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent",
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
         payload,
         {
           headers: {
