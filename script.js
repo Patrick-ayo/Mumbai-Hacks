@@ -1,4 +1,4 @@
-﻿/* mumbai hacks */
+/* mumbai hacks */
 // Theme toggle functionality
 function toggleTheme() {
   const body = document.body;
@@ -409,7 +409,7 @@ async function verifyClaim() {
   try {
     // 3. Send claim to your backend API
     const response = await fetch(
-      "https://misinfo-mau4.onrender.com/api/check",
+      "http://localhost:8080/api/check",
       {
         // Use correct port
         method: "POST",
@@ -852,7 +852,7 @@ input.addEventListener("keypress", async function (e) {
     // Send message to backend
     try {
       const response = await fetch(
-        "https://misinfo-mau4.onrender.com/api/chatbot",
+        "http://localhost:8080/api/chatbot",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
